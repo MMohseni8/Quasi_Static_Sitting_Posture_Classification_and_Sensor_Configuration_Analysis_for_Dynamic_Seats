@@ -1,0 +1,1 @@
+# Quasi_Static_Sitting_Posture_Classification_and_Sensor_Configuration_Analysis_for_Dynamic_Seats
